@@ -1,0 +1,250 @@
+
+/* ========================================
+   SISTEM TOL JAGORAWI
+   MODERN BLUE THEME
+======================================== */
+
+/* GENERAL */
+.root {
+    -fx-font-family: "Segoe UI", Arial, sans-serif;
+    -fx-background-color: #F3F6FA;
+}
+
+/* ========================================
+   JUDUL DAN LABEL
+======================================== */
+
+.label {
+    -fx-text-fill: #334155;
+    -fx-font-size: 13px;
+}
+
+.judul {
+    -fx-font-size: 25px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #123B63;
+}
+
+.subjudul {
+    -fx-font-size: 13px;
+    -fx-text-fill: #718096;
+}
+
+/* ========================================
+   TEXT FIELD
+======================================== */
+
+.text-field {
+    -fx-background-color: #FFFFFF;
+    -fx-border-color: #CBD5E1;
+    -fx-border-width: 1px;
+    -fx-border-radius: 7px;
+    -fx-background-radius: 7px;
+    -fx-padding: 10px 12px;
+    -fx-font-size: 13px;
+    -fx-text-fill: #1E293B;
+}
+
+.text-field:focused {
+    -fx-border-color: #2563A6;
+    -fx-border-width: 1.5px;
+    -fx-background-color: #FFFFFF;
+}
+
+.text-field .prompt-text {
+    -fx-fill: #94A3B8;
+}
+
+/* ========================================
+   COMBO BOX
+======================================== */
+
+.combo-box {
+    -fx-background-color: #FFFFFF;
+    -fx-border-color: #CBD5E1;
+    -fx-border-radius: 7px;
+    -fx-background-radius: 7px;
+    -fx-font-size: 13px;
+    -fx-pref-height: 38px;
+}
+
+.combo-box:focused {
+    -fx-border-color: #2563A6;
+}
+
+.combo-box .list-cell {
+    -fx-text-fill: #1E293B;
+    -fx-padding: 8px 10px;
+}
+
+.combo-box-popup .list-view {
+    -fx-background-color: #FFFFFF;
+    -fx-border-color: #CBD5E1;
+}
+
+.combo-box-popup .list-cell:hover {
+    -fx-background-color: #E8F1FA;
+    -fx-text-fill: #123B63;
+}
+
+/* ========================================
+   BUTTON UTAMA
+======================================== */
+
+.button {
+    -fx-cursor: hand;
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+    -fx-padding: 10px 18px;
+    -fx-background-radius: 7px;
+    -fx-border-radius: 7px;
+}
+
+.tombol-utama {
+    -fx-background-color: #2563A6;
+    -fx-text-fill: #FFFFFF;
+    -fx-background-radius: 7px;
+    -fx-font-weight: bold;
+}
+
+.tombol-utama:hover {
+    -fx-background-color: #174B80;
+}
+
+.tombol-utama:pressed {
+    -fx-background-color: #123B63;
+}
+
+/* ========================================
+   BUTTON RESET / KEMBALI
+======================================== */
+
+.tombol-reset {
+    -fx-background-color: #E2E8F0;
+    -fx-text-fill: #334155;
+    -fx-background-radius: 7px;
+    -fx-font-weight: bold;
+}
+
+.tombol-reset:hover {
+    -fx-background-color: #CBD5E1;
+}
+
+.tombol-reset:pressed {
+    -fx-background-color: #94A3B8;
+}
+
+/* ========================================
+   TABLE VIEW
+======================================== */
+
+.table-view {
+    -fx-background-color: #FFFFFF;
+    -fx-background-radius: 8px;
+    -fx-border-color: #DCE4ED;
+    -fx-border-radius: 8px;
+    -fx-border-width: 1px;
+    -fx-padding: 0px;
+    -fx-table-cell-border-color: #E8EDF3;
+}
+
+/* HEADER TABEL */
+
+.table-view .column-header-background {
+    -fx-background-color: #123B63;
+    -fx-background-radius: 8px 8px 0px 0px;
+}
+
+.table-view .column-header {
+    -fx-background-color: transparent;
+    -fx-size: 42px;
+    -fx-border-color: transparent #315575 transparent transparent;
+}
+
+.table-view .column-header .label {
+    -fx-text-fill: #FFFFFF;
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+}
+
+/* ISI TABEL */
+
+.table-view .table-cell {
+    -fx-padding: 10px 7px;
+    -fx-font-size: 11px;
+    -fx-text-fill: #334155;
+    -fx-alignment: CENTER_LEFT;
+}
+
+.table-row-cell {
+    -fx-background-color: #FFFFFF;
+    -fx-cell-size: 40px;
+}
+
+.table-row-cell:odd {
+    -fx-background-color: #F5F8FC;
+}
+
+.table-row-cell:selected {
+    -fx-background-color: #DCEBFA;
+}
+
+.table-row-cell:selected .table-cell {
+    -fx-text-fill: #123B63;
+}
+
+/* PLACEHOLDER TABEL */
+
+.table-view .placeholder .label {
+    -fx-text-fill: #94A3B8;
+    -fx-font-size: 13px;
+}
+
+/* ========================================
+   SCROLL BAR
+======================================== */
+
+.scroll-bar:vertical,
+.scroll-bar:horizontal {
+    -fx-background-color: transparent;
+}
+
+.scroll-bar .thumb {
+    -fx-background-color: #B8C9DB;
+    -fx-background-radius: 10px;
+}
+
+.scroll-bar .thumb:hover {
+    -fx-background-color: #7898B8;
+}
+
+.scroll-bar .track {
+    -fx-background-color: #F1F5F9;
+}
+
+/* ========================================
+   FOCUS
+======================================== */
+
+.button:focused,
+.combo-box:focused,
+.text-field:focused {
+    -fx-focus-color: transparent;
+    -fx-faint-focus-color: transparent;
+}
+
+/* TOMBOL HAPUS */
+.tombol-hapus {
+    -fx-background-color: #DC3545;
+    -fx-text-fill: white;
+    -fx-background-radius: 7px;
+    -fx-font-weight: bold;
+}
+
+.tombol-hapus:hover {
+    -fx-background-color: #B02A37;
+}
+
+.tombol-hapus:pressed {
+    -fx-background-color: #842029;
+}

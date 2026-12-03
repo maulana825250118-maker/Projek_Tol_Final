@@ -1,0 +1,12 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "java",
+      "name": "Launch App",
+      "request": "launch",
+      "mainClass": "com.SistemTol.view.App",
+      "vmArgs": "--module-path \"C:/javafx-sdk-27/lib\" --add-modules javafx.controls,javafx.fxml --enable-native-access=javafx.graphics"
+    }
+  ]
+}

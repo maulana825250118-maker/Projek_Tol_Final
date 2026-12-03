@@ -1,0 +1,89 @@
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.layout.HBox?>
+
+<VBox xmlns="http://javafx.com/javafx/27"
+      xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="com.SistemTol.controller.MainController"
+      spacing="18"
+      alignment="CENTER"
+      prefWidth="600"
+      stylesheets="@../css/style.css">
+
+    <padding>
+        <Insets top="30" right="40" bottom="30" left="40"/>
+    </padding>
+
+    <Label text="SISTEM TOL JAGORAWI" styleClass="judul"/>
+    <Label text="Form Transaksi Tol" styleClass="subjudul"/>
+
+    <VBox spacing="8">
+        <Label text="Jenis Kendaraan"/>
+        <ComboBox fx:id="comboKendaraan"
+                  promptText="Pilih jenis kendaraan"
+                  onAction="#handleJenisDipilih"
+                  maxWidth="Infinity"/>
+    </VBox>
+
+    <!-- Tipe / Roda / Rute: muncul setelah jenis kendaraan dipilih -->
+    <VBox fx:id="boxDetail" spacing="8" visible="false" managed="false">
+        <Label fx:id="lblDetail" text="Tipe"/>
+        <ComboBox fx:id="comboDetail"
+                  promptText="Pilih"
+                  maxWidth="Infinity"/>
+    </VBox>
+
+    <VBox spacing="8">
+        <Label text="Nomor Polisi"/>
+        <TextField fx:id="txtNomorPolisi"
+                   promptText="Masukkan nomor polisi"/>
+    </VBox>
+
+    <VBox spacing="8">
+        <Label text="Gerbang Tol Awal"/>
+        <ComboBox fx:id="comboGerbangAwal"
+                  promptText="Pilih gerbang awal"
+                  maxWidth="Infinity"/>
+    </VBox>
+
+    <VBox spacing="8">
+        <Label text="Gerbang Tol Tujuan"/>
+        <ComboBox fx:id="comboGerbangTujuan"
+                  promptText="Pilih gerbang tujuan"
+                  maxWidth="Infinity"/>
+    </VBox>
+
+    <VBox spacing="8">
+        <Label text="Nomor Kartu Elektronik"/>
+        <TextField fx:id="txtNomorKartu"
+                   promptText="Masukkan nomor kartu"/>
+    </VBox>
+
+    <VBox spacing="8">
+        <Label text="Saldo Kartu"/>
+        <TextField fx:id="txtSaldo"
+                   promptText="Masukkan saldo kartu"/>
+    </VBox>
+
+    <HBox alignment="CENTER" spacing="12">
+        <Button text="Proses Transaksi"
+                fx:id="btnProses"
+                styleClass="tombol-utama"
+                onAction="#handleProses"/>
+
+        <Button text="Reset"
+                fx:id="btnReset"
+                styleClass="tombol-reset"
+                onAction="#handleReset"/>
+
+        <Button text="Riwayat Transaksi"
+                styleClass="tombol-utama"
+                onAction="#handleBukaRiwayat"
+                maxWidth="Infinity"/>
+    </HBox>
+
+</VBox>
